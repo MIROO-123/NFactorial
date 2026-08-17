@@ -1,0 +1,21 @@
+.track-details { display: grid; grid-template-columns: minmax(260px, 40%) 1fr; min-height: 390px; border: 1px solid rgba(75, 63, 83, .08); border-radius: 30px; background: rgba(255,255,255,.72); box-shadow: 0 22px 60px rgba(60, 50, 67, .07); overflow: hidden; }
+.track-details__visual { padding: 30px; position: relative; background: linear-gradient(150deg, #f1e9f2 0%, #e5f0ec 100%); display: grid; place-items: center; }
+.track-details__content { padding: 42px 44px; }
+.music-cover { flex: 0 0 auto; position: relative; overflow: hidden; border-radius: 16px; background: linear-gradient(145deg, #d9c6e6, #b9dcd6); box-shadow: 0 12px 25px rgba(66, 53, 75, .13); }
+.music-cover--small { width: 65px; height: 65px; border-radius: 14px; }.music-cover--large { width: min(100%, 280px); aspect-ratio: 1; border-radius: 25px; box-shadow: 0 25px 50px rgba(73, 57, 83, .2); }
+.cover-mint { background: linear-gradient(145deg, #d5ebdf, #b8d6d6 48%, #e7dce9); }.cover-peach { background: linear-gradient(145deg, #f0d3c2, #efd6c9 44%, #d9cce6); }
+.music-cover__sun { width: 46%; height: 46%; position: absolute; right: -5%; top: -5%; border-radius: 50%; background: rgba(255,255,255,.36); }
+.music-cover__disc { position: absolute; left: 50%; top: 50%; width: 46%; height: 46%; transform: translate(-50%,-50%); display: grid; place-items: center; border-radius: 50%; color: rgba(61, 55, 70, .6); border: 1px solid rgba(255,255,255,.65); background: rgba(255,255,255,.22); backdrop-filter: blur(4px); }
+.music-cover__disc::after { content: ''; position: absolute; width: 13%; height: 13%; border-radius: 50%; background: rgba(255,255,255,.8); }
+.music-cover__grain { position: absolute; inset: 0; opacity: .24; background-image: radial-gradient(rgba(255,255,255,.9) .6px, transparent .7px); background-size: 6px 6px; }
+.match-badge { position: absolute; left: 50%; bottom: 25px; transform: translateX(-50%); white-space: nowrap; padding: 8px 13px; border-radius: 999px; background: rgba(255,255,255,.88); box-shadow: 0 6px 18px rgba(59, 51, 65, .09); color: #615b65; font-size: 10px; font-weight: 600; backdrop-filter: blur(8px); }
+.match-badge span { display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: #87b3a1; }
+.eyebrow { display: flex; align-items: center; gap: 6px; color: #9c82a3; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.track-details h2 { margin: 10px 0 2px; font: 700 clamp(28px, 3.2vw, 40px)/1.15 'Manrope', sans-serif; letter-spacing: -.04em; }.track-artist { margin: 0; color: #807984; font-size: 17px; }
+.track-meta { margin: 30px 0 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 17px 24px; }
+.track-meta span { display: grid; grid-template-columns: 21px 1fr; align-items: center; color: #4c4750; font-size: 12px; }.track-meta svg { grid-row: span 2; color: #a58da6; }.track-meta small { color: #aaa4ac; font-size: 9px; text-transform: uppercase; letter-spacing: .08em; }
+.artist-note { padding-top: 20px; border-top: 1px solid var(--line); display: flex; gap: 12px; align-items: flex-start; }.artist-note__avatar { width: 36px; height: 36px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(140deg, #dccde5, #c4dfda); color: #655b6d; font-weight: 700; font-size: 13px; }.artist-note strong { font-size: 12px; }.artist-note p { margin: 4px 0 0; color: #87818a; font-size: 11px; line-height: 1.5; }
+@media (max-width: 760px) {
+  .track-details { grid-template-columns: 1fr; }.track-details__visual { min-height: 310px; padding: 25px; }.music-cover--large { max-width: 240px; }.track-details__content { padding: 30px 25px 32px; }.track-meta { margin: 25px 0; gap: 16px 12px; }
+}
+

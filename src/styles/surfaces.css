@@ -1,0 +1,45 @@
+/* Цветные поверхности вместо однообразных белых карточек. */
+:root, html body { background-color: var(--canvas); }
+html body { background-image: radial-gradient(circle at 8% 12%, color-mix(in srgb,var(--screen-glow-one) 48%,transparent),transparent 27%), radial-gradient(circle at 92% 38%,color-mix(in srgb,var(--screen-glow-two) 42%,transparent),transparent 30%), linear-gradient(145deg,var(--canvas),color-mix(in srgb,var(--surface-violet) 45%,var(--canvas))); }
+.hero.hero::before { background: radial-gradient(ellipse at 50% 20%,var(--surface-gold),color-mix(in srgb,var(--surface-rose) 70%,transparent) 34%,transparent 68%); }
+.hero .hero__eyebrow { background: color-mix(in srgb,var(--surface-violet) 82%,transparent); }
+
+.search-box { background: color-mix(in srgb,var(--surface-gold) 92%,transparent); }
+.search-history__items button { background: var(--surface-violet); }
+.search-history__items button:hover, .filter-row button.active { background: var(--surface-gold); }
+.filter-row { background: color-mix(in srgb,var(--surface-mint) 78%,var(--surface-violet)); }
+.mini-card { background: var(--surface-violet); }
+.mini-card:nth-child(2n) { background: var(--surface-mint); }
+.mini-card:nth-child(3n) { background: var(--surface-gold); }
+.mini-card:hover { background: color-mix(in srgb,var(--surface-rose) 55%,var(--surface-gold)); }
+.empty-result, .collection-empty { background: color-mix(in srgb,var(--surface-mint) 65%,transparent); }
+
+.auth-shell { background: radial-gradient(circle at 18% 30%,var(--surface-rose),transparent 38%),radial-gradient(circle at 82% 68%,var(--surface-mint),transparent 40%),var(--canvas); }
+.auth-card, .settings-card { border-color: color-mix(in srgb,var(--accent) 12%,transparent); background: linear-gradient(145deg,var(--surface-violet),var(--surface-gold)); }
+.auth-form input, .music-uploader input { background: color-mix(in srgb,var(--surface-gold) 72%,var(--surface-rose)); }
+.profile-avatar, .favorites-cover__art, .personal-album-card__art { background: var(--surface-gold); }
+.music-uploader { background: linear-gradient(125deg,var(--surface-mint),var(--surface-gold)); }
+.file-picker { background: var(--surface-violet); }
+.personal-album-card { background: var(--surface-violet); }
+.saved-track { background: var(--surface-mint); }
+.saved-track:nth-child(2n) { background: var(--surface-violet); }
+.signin-prompt a { background: var(--surface-gold); }
+
+.ai-dialog { border-color: color-mix(in srgb,var(--accent-three) 16%,transparent); background: linear-gradient(155deg,var(--surface-violet),var(--surface-mint)); }
+.ai-dialog textarea { background: var(--surface-gold); }
+.dialog-close { background: var(--surface-rose); }
+body .global-player { border-color: color-mix(in srgb,var(--accent-three) 18%,transparent); background: color-mix(in srgb,var(--surface-violet) 92%,transparent); }
+
+.track-details { background: linear-gradient(120deg,var(--surface-violet),var(--surface-gold)); }
+.match-badge { background: var(--surface-mint); }
+.catalog-track { background: var(--surface-mint); }
+.catalog-track:nth-child(2n) { background: var(--surface-violet); }
+.catalog-track:hover { background: var(--surface-gold); }
+.catalog-track__message { background: var(--surface-rose); }
+.album-card { background: var(--surface-violet); }
+.album-card:nth-child(2n) { background: var(--surface-mint); }
+.album-tracks { background: var(--surface-gold); }
+.track-page-actions button, .artist-facts b { background: var(--surface-rose); }
+.theme-option { background: var(--surface-violet); }
+.theme-option:nth-child(2n) { background: var(--surface-mint); }
+.theme-option--active { background: var(--accent-soft); }
