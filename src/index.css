@@ -6,6 +6,7 @@
 @import './styles/catalog.css';
 @import './styles/settings.css';
 @import './styles/surfaces.css';
+@import './styles/collections.css';
 
 :root {
   font-family: 'DM Sans', sans-serif;

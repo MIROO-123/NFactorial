@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { getTrackAudioUrl } from '../lib/userMusic';
+import { recordListening } from '../lib/listeningHistory';
 
 export interface PlayableTrack {
   id: string;
@@ -39,7 +40,8 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
     if (!track.previewUrl && !track.offlineAudioId) return;
     const audio = audioRef.current;
     if (current?.id === track.id) {
-      if (audio.paused) void audio.play(); else audio.pause();
+      if (audio.paused) void audio.play().then(() => recordListening(track)).catch(() => setPlaying(false));
+      else audio.pause();
       return;
     }
     void getTrackAudioUrl(track).then((url) => {
@@ -48,7 +50,7 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
       objectUrlRef.current = url.startsWith('blob:') ? url : '';
       audio.src = url;
       setCurrent(track);
-      void audio.play().catch(() => setPlaying(false));
+      void audio.play().then(() => recordListening(track)).catch(() => setPlaying(false));
     }).catch(() => setPlaying(false));
   };
 

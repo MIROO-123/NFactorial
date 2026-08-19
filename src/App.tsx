@@ -11,6 +11,9 @@ import { ProfilePage } from './pages/ProfilePage';
 import { RegisterPage } from './pages/RegisterPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { TrackPage } from './pages/TrackPage';
+import { HistoryPage } from './pages/HistoryPage';
+import { PlaylistPage } from './pages/PlaylistPage';
+import { PlaylistsPage } from './pages/PlaylistsPage';
 
 export default function App() {
   return (
@@ -22,6 +25,9 @@ export default function App() {
         <Route path="/register" component={RegisterPage} />
         <Route path="/profile" component={ProfilePage} />
         <Route path="/favorites" component={FavoritesPage} />
+        <Route path="/playlists" component={PlaylistsPage} />
+        <Route path="/playlists/:id" component={PlaylistPage} />
+        <Route path="/history" component={HistoryPage} />
         <Route path="/settings" component={SettingsPage} />
         <Route path="/artist/:id" component={ArtistPage} />
         <Route path="/album/:id" component={AlbumPage} />
